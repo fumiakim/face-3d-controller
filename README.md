@@ -14,7 +14,7 @@
 
 ## 🚀 デモ
 
-**[▶ Live Demo](https://YOUR_GITHUB_USERNAME.github.io/face-3d-controller/)**
+**[▶ Live Demo](https://fumiakim.github.io/face-3d-controller/)**
 
 > ⚠️ 初回アクセス時にカメラの使用許可が求められます
 
@@ -33,7 +33,7 @@
 
 ```bash
 # リポジトリをクローン
-git clone https://github.com/YOUR_GITHUB_USERNAME/face-3d-controller.git
+git clone https://github.com/fumiakim/face-3d-controller.git
 cd face-3d-controller
 
 # ローカルサーバーで起動（以下のどちらかを実行）
